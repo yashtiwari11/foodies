@@ -1,0 +1,7 @@
+.active{
+  color: rgb(255, 71, 102) !important;
+}
+
+.dropdown-menu li {
+  cursor: pointer;
+}
